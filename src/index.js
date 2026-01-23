@@ -5,6 +5,6 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <>
     <App />
-    <h1>Happy Birthday</h1>
+    <h1>Happy New Year</h1>
   </>
 );
