@@ -4,7 +4,7 @@ import App from './App';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <>
-  <App />
-  <h1>Happy New Year</h1>
+    <App />
+    <h1>Happy Birthday</h1>
   </>
 );
